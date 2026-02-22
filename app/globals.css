@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Solana Attack Simulator - Dark Cybersecurity Theme */
+    --background: 250 20% 5%; /* #0b0f19 */
+    --foreground: 0 0% 100%;
+    --card: 250 20% 8%;
+    --card-foreground: 0 0% 100%;
+    --popover: 250 20% 8%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 120 100% 53%; /* Neon green: #00ff88 */
+    --primary-foreground: 250 20% 5%;
+    --secondary: 9 100% 64%; /* Orange: #ff9f1c */
+    --secondary-foreground: 250 20% 5%;
+    --muted: 250 10% 25%;
+    --muted-foreground: 250 10% 60%;
+    --accent: 0 100% 60%; /* Red: #ff3b3b */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 250 10% 20%;
+    --input: 250 10% 15%;
+    --ring: 120 100% 53%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-color: rgb(11, 15, 25);
+  }
+
+  html {
+    color-scheme: dark;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glow-green {
+    @apply border border-[#00ff88]/30 shadow-lg shadow-[#00ff88]/10;
+  }
+
+  .glow-red {
+    @apply border border-[#ff3b3b]/30 shadow-lg shadow-[#ff3b3b]/10;
+  }
+
+  .glow-orange {
+    @apply border border-[#ff9f1c]/30 shadow-lg shadow-[#ff9f1c]/10;
+  }
+
+  .neon-text {
+    @apply text-[#00ff88] font-medium;
+  }
+
+  .terminal-text {
+    @apply font-mono text-sm;
+  }
+
+  .smooth-transition {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .hover-glow {
+    @apply hover:shadow-lg hover:shadow-[#00ff88]/20 smooth-transition;
+  }
+}
